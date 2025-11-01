@@ -1,0 +1,77 @@
+<!-- IvanenkoLab09-3.htm -->
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <title>IvanenkoLab09-3 — menu і small класи</title>
+  <style>
+    /* Стилі для меню */
+    .menu {
+      list-style: none;
+      padding: 8px;
+      margin: 0 0 18px 0;
+      display: flex;
+      gap: 12px;
+      background: #f2f6f9;
+      border-radius: 8px;
+      align-items: center;
+    }
+
+    .menu li {
+      padding: 6px 10px;
+      border-radius: 6px;
+    }
+
+    .menu li a {
+      text-decoration: none;
+      font-weight: 600;
+      color: #0b3a66;
+    }
+
+    .menu li a:hover {
+      text-decoration: underline;
+    }
+
+    /* Клас для маленьких повідомлень (як <small>) */
+    .small {
+      display: inline-block;
+      font-size: 12px;
+      color: #555;
+      background: #f8f8f8;
+      padding: 4px 6px;
+      border-radius: 4px;
+      border: 1px solid #eee;
+      margin-left: 6px;
+    }
+
+    body { font-family: Arial, sans-serif; padding: 18px; }
+    h1 { margin-bottom: 12px; }
+  </style>
+</head>
+<body>
+  <h1>Меню сайту та короткі повідомлення</h1>
+
+  <!-- меню як список з класом menu (використано кілька разів) -->
+  <ul class="menu">
+    <li><a href="#">Головна</a></li>
+    <li><a href="#">Про нас</a></li>
+    <li><a href="#">Товари</a></li>
+    <li><a href="#">Контакти</a></li>
+  </ul>
+
+  <p>Нижче — приклад контекстного меню для користувацького розділу:</p>
+
+  <ul class="menu" aria-label="користувацьке меню">
+    <li><a href="#">Профіль</a></li>
+    <li><a href="#">Повідомлення</a></li>
+    <li><a href="#">Налаштування</a></li>
+    <li><a href="#">Вийти</a></li>
+  </ul>
+
+  <p>Деякі маленькі інформаційні підказки в тексті:
+    Адреса поточної сторінки <span class="small">/shop/products/123</span>,
+    Автор — Іваненко І.І. <span class="small">ред.</span></p>
+
+  <p>Інше повідомлення: <span class="small">Оновлено: 01.10.2025</span></p>
+</body>
+</html>
